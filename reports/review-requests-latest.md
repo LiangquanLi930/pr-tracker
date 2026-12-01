@@ -1,6 +1,6 @@
 # Pull Requests Requiring Attention from @LiangquanLi930
 
-**Generated:** 2026-11-30 09:15:23 UTC
+**Generated:** 2026-12-01 16:50:46 UTC
 
 ---
 
@@ -30,7 +30,7 @@
 | 🔧 **CI Status** | 🟡 Pending |
 | 🔍 **Your Review** | 💬 You commented |
 | 📅 **Created** | 2026-11-24 12:09 |
-| 🔄 **Last Updated** | 2026-11-30 07:54 |
+| 🔄 **Last Updated** | 2026-11-30 17:22 |
 
 ### [#122](https://github.com/kubernetes-sigs/karpenter-provider-cluster-api/pull/122) chore: derive builder and CI Go versions from go.mod
 
@@ -42,7 +42,7 @@
 | 🔧 **CI Status** | 🟡 Pending |
 | 🔍 **Your Review** | 💬 You commented |
 | 📅 **Created** | 2026-11-25 19:12 |
-| 🔄 **Last Updated** | 2026-11-26 16:26 |
+| 🔄 **Last Updated** | 2026-12-01 11:35 |
 
 
 ---
