@@ -1,24 +1,24 @@
 # Pull Requests Requiring Attention from @LiangquanLi930
 
-**Generated:** 2026-12-02 22:14:20 UTC
+**Generated:** 2026-12-04 01:36:14 UTC
 
 ---
 
 ## Summary
 
-- **Total PRs Requiring Attention:** 3
+- **Total PRs Requiring Attention:** 2
 - **User:** @LiangquanLi930
 
 ### Categories
 
 - 🔍 **Review Requested:** 0
-- 📌 **Assigned to You:** 2
-- 💬 **Mentioned:** 3
+- 📌 **Assigned to You:** 1
+- 💬 **Mentioned:** 2
 - 👥 **Team Review:** 0
 
 ---
 
-## 📦 kubernetes-sigs/karpenter-provider-cluster-api (2 PRs)
+## 📦 kubernetes-sigs/karpenter-provider-cluster-api (1 PRs)
 
 ### [#121](https://github.com/kubernetes-sigs/karpenter-provider-cluster-api/pull/121) feat: add --cluster-api-namespace to scope the management cluster cache to one namespace
 
@@ -31,18 +31,6 @@
 | 🔍 **Your Review** | 💬 You commented |
 | 📅 **Created** | 2026-11-24 12:09 |
 | 🔄 **Last Updated** | 2026-11-30 17:22 |
-
-### [#127](https://github.com/kubernetes-sigs/karpenter-provider-cluster-api/pull/127) chore: updating versions for 0.3.0 release
-
-| | |
-|---|---|
-| 🏷️  **Reason** | Assigned, Mentioned |
-| 👤 **Author** | @elmiko |
-| 📝 **Review Status** | ⏳ Pending Review |
-| 🔧 **CI Status** | 🟡 Pending |
-| 🔍 **Your Review** | 💬 You commented |
-| 📅 **Created** | 2026-12-01 17:13 |
-| 🔄 **Last Updated** | 2026-12-02 15:34 |
 
 
 ---
