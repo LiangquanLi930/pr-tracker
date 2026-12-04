@@ -1,6 +1,6 @@
 # Open Pull Requests for @LiangquanLi930
 
-**Generated:** 2026-12-02 22:14:08 UTC
+**Generated:** 2026-12-04 01:36:03 UTC
 
 ---
 
@@ -19,9 +19,9 @@
 | | |
 |---|---|
 | 📝 **Review Status** | ⏳ Pending Review |
-| 🔧 **CI Status** | 🟡 Pending |
+| 🔧 **CI Status** | ❌ Failed |
 | 📅 **Created** | 2026-11-26 10:08 |
-| 🔄 **Last Updated** | 2026-12-02 07:49 |
+| 🔄 **Last Updated** | 2026-12-03 18:21 |
 
 
 ---
