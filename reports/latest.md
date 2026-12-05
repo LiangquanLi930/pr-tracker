@@ -1,28 +1,14 @@
 # Open Pull Requests for @LiangquanLi930
 
-**Generated:** 2026-12-04 01:36:03 UTC
+**Generated:** 2026-12-05 08:37:36 UTC
 
 ---
 
 ## Summary
 
-- **Total Open PRs:** 2
-- **Repositories:** 2
+- **Total Open PRs:** 1
+- **Repositories:** 1
 - **User:** @LiangquanLi930
-
----
-
-## 📦 kubernetes-sigs/karpenter-provider-cluster-api (1 PRs)
-
-### [#123](https://github.com/kubernetes-sigs/karpenter-provider-cluster-api/pull/123) chore: bump Cluster API to v1.13 and Karpenter to v1.14
-
-| | |
-|---|---|
-| 📝 **Review Status** | ⏳ Pending Review |
-| 🔧 **CI Status** | ❌ Failed |
-| 📅 **Created** | 2026-11-26 10:08 |
-| 🔄 **Last Updated** | 2026-12-03 18:21 |
-
 
 ---
 
