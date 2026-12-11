@@ -1,37 +1,20 @@
 # Pull Requests Requiring Attention from @LiangquanLi930
 
-**Generated:** 2026-12-10 14:56:04 UTC
+**Generated:** 2026-12-11 15:57:00 UTC
 
 ---
 
 ## Summary
 
-- **Total PRs Requiring Attention:** 2
+- **Total PRs Requiring Attention:** 1
 - **User:** @LiangquanLi930
 
 ### Categories
 
 - 🔍 **Review Requested:** 0
-- 📌 **Assigned to You:** 1
-- 💬 **Mentioned:** 2
+- 📌 **Assigned to You:** 0
+- 💬 **Mentioned:** 1
 - 👥 **Team Review:** 0
-
----
-
-## 📦 kubernetes-sigs/karpenter-provider-cluster-api (1 PRs)
-
-### [#121](https://github.com/kubernetes-sigs/karpenter-provider-cluster-api/pull/121) feat: add --cluster-api-namespace to scope the management cluster cache to one namespace
-
-| | |
-|---|---|
-| 🏷️  **Reason** | Assigned, Mentioned |
-| 👤 **Author** | @Mmduh-483 |
-| 📝 **Review Status** | ⏳ Pending Review |
-| 🔧 **CI Status** | 🟡 Pending |
-| 🔍 **Your Review** | 💬 You commented |
-| 📅 **Created** | 2026-11-24 12:09 |
-| 🔄 **Last Updated** | 2026-12-09 12:57 |
-
 
 ---
 
